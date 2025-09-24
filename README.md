@@ -1,1 +1,3 @@
-# Main Branch change
+#Git Practice
+##Added about selection
+#Conflict Resolved
